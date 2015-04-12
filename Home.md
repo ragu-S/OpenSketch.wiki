@@ -1,4 +1,4 @@
-**# Welcome to the OpenSketch wiki!**
+# **Welcome to the OpenSketch wiki!**
 
 ## **What is Open Sketch?**
 
