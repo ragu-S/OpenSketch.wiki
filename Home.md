@@ -6,7 +6,7 @@ Open sketch is an online whiteboard aimed at enhancing ideation and collaboratio
 
 Why would you use Open Sketch?
 
-If you need to work with a talented developer in a different geographical location as you, or 
+If you need to work with a talented developer in a different geographical location as you 
 
 **Link to live demo**
 https://github.com/ragu-S/ragu-S.github.io
