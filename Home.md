@@ -9,4 +9,7 @@ Why would you use Open Sketch?
 If you need to work with a talented developer in a different geographical location as you 
 
 **Link to live demo**
+http://ragu-s.github.io/Open%20Sketch
+
+**Link to Source Code**
 https://github.com/ragu-S/ragu-S.github.io
